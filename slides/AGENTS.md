@@ -66,6 +66,7 @@ Al buscar material por semana, **ordenar por la sesión real**, no por el nombre
 | `2026-10-23_indicaciones_primera_sustentacion_formulacion_v1.md` | EVALUACIÓN | Sustentación V1: informe 27 oct, exposición 29 oct | Completo: 7 apartados + rúbrica 20 pts |
 | `2026-11-05_presentacion_05nov2026_unsaac.md` | SESIÓN | 05 nov (jue). «Validación y fortalecimiento de la Formulación V1» | Completo |
 | `2026-11-12_formulacion_ti_gestion_interesados_12_noviembre_2026_ajustada.md` | SESIÓN | 12 nov (jue). «Gestión de interesados» — **unidad 2** | Versión «ajustada» (revisada) |
+| `2026-11-26_sesion_26_nov_gestion_cronograma_proyectos_ti_unsaac.md` | SESIÓN | 26 nov (jue). «Gestión del cronograma de proyectos de TI» (EDT, red, CPM, Gantt) | Completo, 27 pp. Fuente por WhatsApp; no está en Classroom |
 
 ## Familias en detalle
 
@@ -86,6 +87,7 @@ Los decks forman una secuencia continua; cada uno asume el anterior:
 22 oct  costos (TCO), riesgos (P×I, EMV), cadena V1
 05 nov  auditoría de la V1: evidencia, requisitos, costos
 12 nov  gestión de interesados → abre la SEGUNDA UNIDAD
+26 nov  cronograma: EDT → actividades → red → CPM y Gantt
 ```
 
 Notas de secuencia:
@@ -99,6 +101,9 @@ Notas de secuencia:
   la ejecución. Usar el deck equivocado cambia el capítulo del informe.
 - El corte de unidad es explícito en el deck del 12 nov («PRIMERA UNIDAD ·
   FORMULACIÓN» vs «SEGUNDA UNIDAD · GESTIÓN»).
+- El deck del 26 nov **no está publicado en Classroom**: llegó por WhatsApp el
+  mismo día. Después del 12 nov, Classroom solo registra la exposición de la V2
+  (17 nov). El PDF fuente no se versiona, como todos los `.pdf`.
 
 ### FICHA / GUÍA
 
