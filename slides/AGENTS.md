@@ -67,6 +67,8 @@ Al buscar material por semana, **ordenar por la sesión real**, no por el nombre
 | `2026-11-05_presentacion_05nov2026_unsaac.md` | SESIÓN | 05 nov (jue). «Validación y fortalecimiento de la Formulación V1» | Completo |
 | `2026-11-12_formulacion_ti_gestion_interesados_12_noviembre_2026_ajustada.md` | SESIÓN | 12 nov (jue). «Gestión de interesados» — **unidad 2** | Versión «ajustada» (revisada) |
 | `2026-11-26_sesion_26_nov_gestion_cronograma_proyectos_ti_unsaac.md` | SESIÓN | 26 nov (jue). «Gestión del cronograma de proyectos de TI» (EDT, red, CPM, Gantt) | Completo, 27 pp. Fuente por WhatsApp; no está en Classroom |
+| `2026-12-16_sesion_15_dic_gestion_calidad_recursos_comunicaciones_unsaac.md` | SESIÓN | 15 dic (mar). «Gestión de la calidad, recursos y comunicaciones» — **unidad 2** | Completo, 49 pp. Publicado en Classroom (material «15 DIC 26», archivo 01) |
+| `2026-12-16_ficha_lectura_practica_guiada_videoconferencia_15dic2026.md` | FICHA/GUÍA | 15 dic (mar). «¿Es suficiente instalar los equipos?» — lectura y práctica guiada sobre conformidad (caso videoconferencia) | Completo, 4 pp. Publicado en Classroom como Tarea (archivo 03; vence 17 dic) |
 
 ## Familias en detalle
 
@@ -88,6 +90,7 @@ Los decks forman una secuencia continua; cada uno asume el anterior:
 05 nov  auditoría de la V1: evidencia, requisitos, costos
 12 nov  gestión de interesados → abre la SEGUNDA UNIDAD
 26 nov  cronograma: EDT → actividades → red → CPM y Gantt
+15 dic  calidad, recursos y comunicaciones; ficha de conformidad del caso videoconferencia
 ```
 
 Notas de secuencia:
@@ -102,8 +105,11 @@ Notas de secuencia:
 - El corte de unidad es explícito en el deck del 12 nov («PRIMERA UNIDAD ·
   FORMULACIÓN» vs «SEGUNDA UNIDAD · GESTIÓN»).
 - El deck del 26 nov **no está publicado en Classroom**: llegó por WhatsApp el
-  mismo día. Después del 12 nov, Classroom solo registra la exposición de la V2
-  (17 nov). El PDF fuente no se versiona, como todos los `.pdf`.
+  mismo día. Entre el 12 nov y el 15 dic, Classroom solo registró la exposición
+  de la V2 (17 nov). El 15 dic se publicaron la presentación de calidad, recursos
+  y comunicaciones (`01`) y la ficha de lectura y práctica guiada (`03`); no hay
+  archivo `02` en Classroom. Los PDF fuente no se versionan, como todos los
+  `.pdf`.
 
 ### FICHA / GUÍA
 
@@ -112,6 +118,10 @@ Notas de secuencia:
   de *forma* de un árbol del problema con registro de evidencia.
 - `2026-10-22_guia_estudiantes_caso_tdr_videoconferencia_22oct2026.md`: rejilla de lectura crítica del TDR
   (hecho / vacío / inconsistencia / mejora). Repetible para el proyecto propio.
+- `2026-12-16_ficha_lectura_practica_guiada_videoconferencia_15dic2026.md`:
+  ficha de lectura y práctica guiada del 15 dic sobre la conformidad de la
+  instalación (caso videoconferencia). El escenario y los criterios adicionales
+  son simulados; el TDR y su valor referencial son históricos (2021).
 
 ### CASO
 
