@@ -11,7 +11,7 @@ este repositorio se compila, se enlaza ni se copia literal al informe.
 ## Estructura
 
 ```text
-slides/                 deck y consignas del curso IF483BIN (20 archivos .md)
+slides/                 deck y consignas del curso IF483BIN (21 archivos .md)
   AGENTS.md             inventario, secuencia de sesiones y rarezas → leerlo antes de citar
 pensamiento-ia-labos/
   README.md             índice de temas, diferencias por grupo y cómo regenerar

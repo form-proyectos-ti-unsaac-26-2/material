@@ -69,6 +69,7 @@ Al buscar material por semana, **ordenar por la sesión real**, no por el nombre
 | `2026-11-26_sesion_26_nov_gestion_cronograma_proyectos_ti_unsaac.md` | SESIÓN | 26 nov (jue). «Gestión del cronograma de proyectos de TI» (EDT, red, CPM, Gantt) | Completo, 27 pp. Fuente por WhatsApp; no está en Classroom |
 | `2026-12-16_sesion_15_dic_gestion_calidad_recursos_comunicaciones_unsaac.md` | SESIÓN | 15 dic (mar). «Gestión de la calidad, recursos y comunicaciones» — **unidad 2** | Completo, 49 pp. Publicado en Classroom (material «15 DIC 26», archivo 01) |
 | `2026-12-16_ficha_lectura_practica_guiada_videoconferencia_15dic2026.md` | FICHA/GUÍA | 15 dic (mar). «¿Es suficiente instalar los equipos?» — lectura y práctica guiada sobre conformidad (caso videoconferencia) | Completo, 4 pp. Publicado en Classroom como Tarea (archivo 03; vence 17 dic) |
+| `2026-12-16_ficha_actividad_presupuesto_v2_unsaac.md` | EVALUACIÓN | — Consigna V2 (unidad 2): «Presupuesto del proyecto – V2», ficha de actividad grupal y rúbrica analítica | Completo, 3 pp. Recibida por correo/equipo; no figura en Classroom; entrega 10 dic 2026 |
 
 ## Familias en detalle
 
@@ -146,6 +147,13 @@ de hoy, y la ausencia de una partida no prueba que no se ejecutó.
   explícita de lo que *no* se exige todavía. Declara ser una adaptación
   pedagógica: si aparece otra indicación oficial posterior, se valida con el
   docente.
+- `2026-12-16_ficha_actividad_presupuesto_v2_unsaac.md`: ficha de actividad
+  grupal de la segunda unidad para el Presupuesto V2 (entrega 10 dic 2026,
+  rúbrica 20 pts). Pide base de estimación, presupuesto desagregado por EDT,
+  sustento verificable, reservas de tiempo y costo, consolidación, distribución
+  temporal con curva S y comparación V1–V2; entregables 01 Excel editable,
+  02 Informe PDF y 03 cronograma corregido solo si cambió. Es la consigna que
+  manda para el formato y contenido del entregable V2.
 
 ## Rarezas conocidas
 
